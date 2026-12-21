@@ -11,7 +11,7 @@ Open to remote roles worldwide (USD/EUR or BRL).
 
 | Project | Highlights |
 | --- | --- |
-| **[EspetoHub](https://github.com/Rassati/EspetoHub)** | Mobile-first order & catalog management app built for real small-business operations (**Next.js, TypeScript, Supabase/PostgreSQL**). Server-side transactional pricing (`create_order` RPC with integer `price_cents`), multi-tenant RLS, PDF receipt generation, in-memory `pglite` migration tests, and GitHub Actions CI. |
+| **[EspetoHub](https://github.com/Rassati/EspetoHub)** | Mobile-first order & catalog management app built for real small-business operations (**Next.js, TypeScript, Supabase/PostgreSQL**). Server-side transactional pricing (`create_order` RPC with integer `price_cents`), multi-tenant RLS, PDF receipt generation, in-memory `pglite` migration tests, and GitHub Actions CI. **[Live demo](https://espeto-hub.vercel.app/#demonstracao)** |
 | **[SubtitleClick](https://github.com/Rassati/SubtitleClick)** | Zero-dependency Chrome Extension (**Manifest V3, vanilla JS**) for local YouTube subtitle translation and spaced vocabulary review. Strict CSP, keyboard accessibility, and automated **Playwright + `node --test`** suites. |
 | **[Mod3D_9Kings](https://github.com/Rassati/Mod3D_9Kings)** | First-person exploration mod in **C# (`.NET 6`, Unity IL2CPP + BepInEx 6)** with automated UI regression tooling. |
 
